@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer · AI Builder · Video Editor from Egypt 🇪🇬</h3>
 
 <p align="center">
-<a href="https://1fearness1.github.io">🌐 Portfolio</a> •
+<a href="https://mazen-elmetwaly.github.io">🌐 Portfolio</a> •
 <a href="mailto:mazen.mohamed.swim@gmail.com">📧 Email</a>
 </p>
 
@@ -31,11 +31,11 @@
 ### 📌 Featured projects
 | Project | What it does | Stack |
 |---|---|---|
-| [PlumSMP Dashboard](https://github.com/1fearness1/PlumSMP-Dashboard-Web) | Web dashboard for PlumSMP punishments | PHP |
-| [Apex Portfolio](https://github.com/1fearness1/apex-portfolio-web) | Portfolio website codebase | Web |
+| [PlumSMP Dashboard](https://github.com/mazen-elmetwaly/PlumSMP-Dashboard-Web) | Web dashboard for PlumSMP punishments | PHP |
+| [Apex Portfolio](https://github.com/mazen-elmetwaly/apex-portfolio-web) | Portfolio website codebase | Web |
 
 ### 📊 GitHub stats
 <p align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=1fearness1&show_icons=true&theme=tokyonight" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1fearness1&layout=compact&theme=tokyonight" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=mazen-elmetwaly&show_icons=true&theme=tokyonight" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazen-elmetwaly&layout=compact&theme=tokyonight" />
 </p>
